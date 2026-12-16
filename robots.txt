@@ -1,0 +1,6 @@
+# Search engines and AI assistants are welcome, including
+# Googlebot, Bingbot, OAI-SearchBot, GPTBot, ClaudeBot and PerplexityBot.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.springdaleventures.com/sitemap.xml

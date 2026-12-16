@@ -1,9 +1,50 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Springdale Ventures</title>
-<script>
-// Old WordPress addresses (/about/, /team/, /brands/, /contact/) land here on GitHub Pages. Send them to the matching page.
-(function(){var p=location.pathname.toLowerCase().replace(/\/+$/,'').split('/').pop();
-var map={about:'about',team:'team',brands:'portfolio',portfolio:'portfolio',contact:'contact'};
-var base=location.pathname.indexOf('/',1)>0&&!map[location.pathname.split('/')[1]]?'/'+location.pathname.split('/')[1]+'/':'/';
-location.replace(base+(map[p]?'#'+map[p]:''));})();
-</script></head><body><p>Redirecting to <a href="/">Springdale Ventures</a>…</p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Springdale Ventures</title>
+<meta name="description" content="This page does not exist.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Gantari:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Springdale Ventures home"><img src="/assets/logo.png" width="1494" height="265" alt="Springdale Ventures logo"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main" id="mainNav">
+      <a class="nav-link" href="/about/">About</a>
+      <a class="nav-link" href="/portfolio/">Portfolio</a>
+      <a class="nav-link" href="/team/">Team</a>
+      <a class="nav-link" href="/contact/">Contact</a>
+      <a class="btn primary" href="/contact/">Pitch us <span class="arr">→</span></a>
+    </nav>
+  </div>
+</header>
+
+<main><div class="page-head" style="border:0"><div class="wrap"><div class="eyebrow">404</div><h1>Not on the shelf.</h1><p class="lede">That page does not exist. Try the <a href="/portfolio/">portfolio</a>, the <a href="/team/">team</a>, or <a href="/contact/">pitch us</a>.</p></div></div></main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="lg foot-logo" style="--src:url(/assets/logo.png)" role="img" aria-label="Springdale Ventures"></span>
+        <p style="margin-top:20px;max-width:40ch">Early-stage consumer venture from Santa Fe, Austin, and Chicago. News on our brands and events, a few times a year.</p>
+        <a class="signup-link" href="mailto:hello@springdaleventures.com?subject=Add%20me%20to%20Springdale%20news">Join the news list <span class="arr">→</span></a>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="/about/">About</a></li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/team/">Team</a></li><li><a href="/contact/">Pitch us</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://www.linkedin.com/company/springdale-ventures/">LinkedIn</a></li><li><a href="https://www.instagram.com/springdaleventures/">Instagram</a></li><li><a href="mailto:hello@springdaleventures.com">hello@springdaleventures.com</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© <span id="yr">2026</span> Springdale Ventures, LLC</span><a href="/privacy/">Privacy Policy</a></div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

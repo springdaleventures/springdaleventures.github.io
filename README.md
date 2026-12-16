@@ -1,18 +1,16 @@
 # springdaleventures.com
 
-Static site for Springdale Ventures. No build step: `index.html` plus the `assets` folder.
+Static site for Springdale Ventures on GitHub Pages. No build step.
 
-## Publish on GitHub Pages
-1. Create a repository and upload everything in this folder (keep the `assets` folder as is).
-2. In the repository: Settings > Pages > Build and deployment > Source: "Deploy from a branch", Branch: `main`, folder `/ (root)`. Save.
-3. To use springdaleventures.com: on the same Pages screen, enter `www.springdaleventures.com` under Custom domain, then point the domain's DNS at GitHub Pages (a `CNAME` record for `www` to `<your-github-username>.github.io`, plus GitHub's four `A` records for the bare domain). Tick "Enforce HTTPS" once it is available.
-
-Old links like /about/, /team/, /brands/ and /contact/ are sent to the matching page by `404.html`.
+## Where things are
+- Home: `index.html`. Other pages: `about/index.html`, `portfolio/index.html`, `team/index.html`, `contact/index.html`, `privacy/index.html`.
+- Design: `assets/site.css`. Menu and portfolio filters: `assets/site.js`.
+- Old addresses: `/brands/` forwards to `/portfolio/`, and links like `/#team` forward to `/team/`.
+- If the repository has a `CNAME` file, keep it. It holds the custom domain.
 
 ## Editing
-- Text: edit `index.html` directly on GitHub (pencil icon). Each page is a `<div class="view" id="v-...">` block.
-- Portfolio brands: the `P` list near the bottom of `index.html`. Each line is
-  `[name, logo file, fund ("I", "II", "III"), category, description, exit text, website]`.
-  Logos live in `assets/` as `b_<logo file>.png` (black on transparent). Leave exit text empty for active companies.
-- Home page logo wall: the `featured` list right below `P`.
-- Pitch form: the Contact page embeds the Airtable form `shrlMVv0nMnwOBltE`, same as the old site. Search for `airtable.com/embed` to change it.
+- Text: edit the page's `index.html` on GitHub (pencil icon).
+- Header and footer are repeated in every page, so change them in each one.
+- Add a brand: in `portfolio/index.html`, copy an `<article class="pcard" ...>` line, then change the name, link, description, logo, `data-fund`, `data-cat` and `data-exit` (1 if exited). Add it to the `ItemList` near the top of the file and update the brand count. Logos are `assets/b_<name>.png`, black on transparent.
+- Change a team member: update both the visible text and the `application/ld+json` block at the top of `team/index.html`.
+- After a real content change, update that page's `<lastmod>` date in `sitemap.xml`.
