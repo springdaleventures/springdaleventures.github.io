@@ -332,3 +332,8 @@ h3{font-weight:700;letter-spacing:0;color:#035C67}
 @media (max-width:760px){.faq>div{grid-template-columns:1fr}}
 .pname{font-family:var(--display);font-size:18px;font-weight:700;line-height:1.2;letter-spacing:0;text-transform:none;margin-top:6px}
 .pname a{text-decoration:none}.pname a:hover{color:var(--teal);text-decoration:underline}
+
+/* Track record band on the homepage */
+.band .exit{align-items:center;text-align:center}
+.band .exit .to{text-align:center}
+.band .track-head{margin-bottom:12px}
